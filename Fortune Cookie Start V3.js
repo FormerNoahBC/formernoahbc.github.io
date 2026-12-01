@@ -131,784 +131,784 @@ lib.ssMetadata = [
 
 
 (lib.burst00 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_7"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_62"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.burst01 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_7"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_62"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.burst02 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_8"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_61"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.burst03 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_8"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_61"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.burst04 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_9"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_60"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.burst05 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_9"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_60"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.burst06 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_10"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_59"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.burst07 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_10"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_59"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.burst08 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_11"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_58"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.burst09 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_11"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_58"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.burst10 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_12"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_57"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.burst11 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_12"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_57"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle000 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_13"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_56"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle001 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_13"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_56"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle002 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_14"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_55"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle003 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_14"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_55"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle004 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_15"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_54"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle005 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_15"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_54"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle006 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_16"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_53"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle007 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_16"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_53"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle008 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_17"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_52"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle009 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_17"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_52"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle010 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_18"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_51"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle011 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_18"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_51"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle012 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_19"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_50"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle013 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_19"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_50"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle014 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_20"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_49"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle015 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_20"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_49"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle016 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_21"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_48"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle017 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_21"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_48"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle018 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_22"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_47"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle019 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_22"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_47"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle020 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_23"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_46"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle021 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_23"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_46"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle022 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_24"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_45"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle023 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_24"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_45"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle024 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_25"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_44"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle025 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_25"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_44"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle026 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_26"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_43"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle027 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_26"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_43"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle028 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_27"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_42"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle029 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_27"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_42"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle030 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_28"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_41"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle031 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_28"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_41"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle032 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_29"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_40"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle033 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_29"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_40"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle034 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_30"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_39"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle035 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_30"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_39"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle036 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_31"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_38"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle037 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_31"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_38"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle038 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_32"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_37"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle039 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_32"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_37"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle040 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_33"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_36"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle041 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_33"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_36"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle042 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_34"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_35"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle043 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_34"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_35"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle044 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_35"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_34"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle045 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_35"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_34"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle046 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_36"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_33"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle047 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_36"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_33"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle048 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_37"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_32"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle049 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_37"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_32"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle050 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_38"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_31"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle051 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_38"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_31"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle052 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_39"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_30"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle053 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_39"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_30"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle054 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_40"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_29"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle055 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_40"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_29"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle056 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_41"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_28"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle057 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_41"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_28"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle058 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_42"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_27"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle059 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_42"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_27"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle060 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_43"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_26"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle061 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_43"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_26"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle062 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_44"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_25"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle063 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_44"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_25"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle064 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_45"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_24"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle065 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_45"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_24"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle066 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_46"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_23"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle067 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_46"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_23"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle068 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_47"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_22"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle069 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_47"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_22"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle070 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_48"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_21"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle071 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_48"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_21"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle072 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_49"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_20"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle073 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_49"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_20"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle074 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_50"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_19"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle075 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_50"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_19"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle076 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_51"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_18"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle077 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_51"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_18"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle078 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_52"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_17"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle079 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_52"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_17"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle080 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_53"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_16"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle081 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_53"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_16"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle082 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_54"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_15"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle083 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_54"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_15"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle084 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_55"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_14"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle085 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_55"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_14"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle086 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_56"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_13"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle087 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_56"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_13"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle088 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_57"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_12"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle089 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_57"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_12"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle090 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_58"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_11"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle091 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_58"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_11"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle092 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_59"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_10"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle093 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_59"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_10"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle094 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_60"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_9"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle095 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_60"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_9"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle096 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_61"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_8"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle097 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_61"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_8"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle098 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_62"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_7"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.doodle099 = function() {
-	this.initialize(ss["Fortune Cookie Start V3_atlas_62"]);
+	this.initialize(ss["Fortune Cookie Start V3_atlas_7"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
@@ -1214,9 +1214,9 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.text = new cjs.Text("Try Again", "35px 'Neutraface 2 Text Book'");
+	this.text = new cjs.Text("Have Another", "bold 30px 'Neutraface 2 Text Bold'", "#FFFFFF");
 	this.text.textAlign = "center";
-	this.text.lineHeight = 45;
+	this.text.lineHeight = 40;
 	this.text.lineWidth = 183;
 	this.text.parent = this;
 	this.text.setTransform(-1.1,-21.35);
@@ -1226,7 +1226,7 @@ if (reversed == null) { reversed = false; }
 	this.shape.setTransform(0.025,0.025);
 
 	this.shape_1 = new cjs.Shape();
-	this.shape_1.graphics.f("#FFCC66").s().p("AtLFRQiLAAhjhjQhjhiAAiMIAAAAQAAiLBjhjQBjhiCLAAIaXAAQCLAABjBiQBjBjAACLIAAAAQAACMhjBiQhjBjiLAAg");
+	this.shape_1.graphics.f("#4DA6E0").s().p("AtLFRQiLAAhjhjQhjhiAAiMIAAAAQAAiLBjhjQBjhiCLAAIaXAAQCLAABjBiQBjBjAACLIAAAAQAACMhjBiQhjBjiLAAg");
 	this.shape_1.setTransform(0.025,0.025);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.shape_1},{t:this.shape},{t:this.text}]}).wait(1));
@@ -1351,13 +1351,17 @@ if (reversed == null) { reversed = false; }
 		
 		// List of possible fortunes
 		var fortunes = [
-		    "Rabbi Rodich, is this what you wanted?",
-		    "Happiness is a movie ticket and a takeout menu.",
-		    "Temple is waiting for you",
-		    "Temple specific messaging.",
+		    "The first bite is for joy. The last is for sharing",
 		    "Be the mensch you wish to meet.",
-		    "Today is full of wontons.",
-		    "Maybe go see a movie?"
+		    "You will soon be invited to another jewish event.",
+		    "Happiness is a movie ticket and a takeout menu.",
+		    "A little Chutzpah will open new doors",
+		    "Your kindness is your greatest Mitzvah",
+		    "Your future looks bright. Bring a sweater anyway.",
+			"Your cup runneth over with wonton soup.",
+		    "Challah at someone you love",
+		    "The wise order enough for tommorow",
+			"Bagels toasting on an open fire"
 		];
 		
 		// Selected fortune
@@ -1411,10 +1415,20 @@ if (reversed == null) { reversed = false; }
 	// actions tween:
 	this.timeline.addTween(cjs.Tween.get(this).call(this.frame_0).wait(4).call(this.frame_4).wait(1).call(this.frame_5).wait(52).call(this.frame_57).wait(1).call(this.frame_58).wait(60));
 
+	// Instructions
+	this.text = new cjs.Text("Tap for your fortune", "bold 53px 'Neutraface 2 Text Bold'", "#FFFFFF");
+	this.text.textAlign = "center";
+	this.text.lineHeight = 69;
+	this.text.lineWidth = 475;
+	this.text.parent = this;
+	this.text.setTransform(652.05,78.55);
+
+	this.timeline.addTween(cjs.Tween.get(this.text).to({_off:true},5).wait(113));
+
 	// Reset_Button
 	this.reset_btn = new lib.ResetButton2();
 	this.reset_btn.name = "reset_btn";
-	this.reset_btn.setTransform(610.65,622.55);
+	this.reset_btn.setTransform(646.45,567.8);
 	this.reset_btn._off = true;
 
 	this.timeline.addTween(cjs.Tween.get(this.reset_btn).wait(58).to({_off:false},0).to({_off:true},2).wait(58));
