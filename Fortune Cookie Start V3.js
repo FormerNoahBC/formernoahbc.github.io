@@ -1355,7 +1355,7 @@ if (reversed == null) { reversed = false; }
 		    "Happiness is a movie ticket and a takeout menu.",
 		    "Temple is waiting for you",
 		    "Temple specific messaging.",
-		    "oof, it's not looking good.'.",
+		    "Be the mensch you wish to meet.",
 		    "Today is full of wontons.",
 		    "Maybe go see a movie?"
 		];
