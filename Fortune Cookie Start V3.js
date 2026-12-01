@@ -1352,12 +1352,12 @@ if (reversed == null) { reversed = false; }
 		// List of possible fortunes
 		var fortunes = [
 		    "Rabbi Rodich, is this what you wanted?",
-		    "your bagel order is what?!?!.",
-		    "Man... That Noah is a special guy.'.",
+		    "Happiness is a movie ticket and a takeout menu.",
+		    "Temple is waiting for you",
 		    "Temple specific messaging.",
 		    "oof, it's not looking good.'.",
-		    "Today is full of dissapointments.",
-		    "Something wonderful is happening to someone else."
+		    "Today is full of wontons.",
+		    "Maybe go see a movie?"
 		];
 		
 		// Selected fortune
